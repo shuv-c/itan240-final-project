@@ -1,5 +1,13 @@
 ## ITAN 240 - Final Project Reflection
 
+## Screen Recording Link
+
+Due to the file size exceeding D2L's upload limit, the screen recording is hosted on Google Drive:
+
+https://drive.google.com/file/d/1fRn0o942QRD0bcRARt_uYWHb4KGl8NdA/view?usp=drive_link
+
+---
+
 Shuvam Prasai
 
 
